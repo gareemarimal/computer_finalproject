@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Dashboard - FocusFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="task-page-body">
+
+<nav>
+    <h2>FocusFlow</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+           <a href="pomodoro.html">Pomodoro</a>  
+        <a href="tasks.html" class="active">Tasks</a>
+        <a href="about.html">About</a>
+  
+    </div>
+</nav>
+
+<main class="dashboard-wrapper">
+    <aside class="sidebar">
+        <div class="stat-card">
+            <h3>Overall Progress</h3>
+            <div class="progress-circle">
+                <span id="progressPercentage">0%</span>
+            </div>
+        </div>
+        <div class="stat-card">
+            <h4>Total Tasks</h4>
+            <p id="totalCount">0 / 10</p>
+        </div>
+        <div class="stat-card">
+            <h4>Status</h4>
+            <p id="statusText">No Tasks Yet</p>
+        </div>
+    </aside>
+
+    <section class="task-main">
+        <header class="task-header">
+            <h1>Daily Objectives</h1>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="What is your next focus?">
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+        </header>
+
+        <ul id="taskList" class="task-grid">
+            </ul>
+    </section>
+</main>
+
+<footer>
+    <p>FocusFlow © 2026 | MADE BY GAREEMA RIMAL</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
